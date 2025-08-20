@@ -47,7 +47,7 @@ plt.axis('off')
 plt.tight_layout()
 plt.show()
 
-# Testing a GitHub Update
+# Testing a GitHub Updat
 
 # === 5. Plot histogram of grayscale image ===
 
